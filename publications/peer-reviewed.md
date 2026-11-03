@@ -82,7 +82,7 @@ This page provides a **list of my refereed journal publications**. Additional it
 
 <li>Tang, Y., Guo, Q., Su, C., Chen, X. (2017). “Flooding in Delta Areas under Changing Climate: Response of Design Flood Level to Non-Stationarity in Both Inflow Floods and High Tides in South China.” <em>Water</em>, 9, 471. <a href="https://doi.org/10.3390/w9070471">https://doi.org/10.3390/w9070471</a></li>
 
-<li>Kang, H., Guo, Q., Lian, J., Chen, L. (2017). “Advances in simulation models for whole-life-cycle effectiveness.” <em>Journal of Hydroelectric Engineering</em>, 36(11): 82–93 (in Chinese with English abstract).</li>
+<li>Kang, H., Guo, Q., Lian, J., Chen, L. (2017). “Advances in simulation models for whole-life-cycle effectiveness of sponge city construction.” <em>Journal of Hydroelectric Engineering</em>, 36(11): 82–93 (in Chinese with English abstract).</li>
 
 <li>Lian, J., Zhang, W., Guo, Q., Liu, F. (2016). “Generation Mechanism and Prediction Model for Low Frequency Noise Induced by Energy Dissipating Submerged Jets during Flood Discharge from a High Dam.” <em>International Journal of Environmental Research and Public Health</em>, 13, 594. <a href="https://doi.org/10.3390/ijerph13060594">https://doi.org/10.3390/ijerph13060594</a></li>
 
