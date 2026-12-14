@@ -12,7 +12,7 @@ The following media interviews document public communication and outreach relate
 
 <ol reversed start="78">
 
-<li><strong>Interview on Stormwater Management at Data Centers</strong>, South Jersey Climate News, December 10, 2026.  
+<li><strong>Interview on Green Infrastruture for Data Centers</strong>, South Jersey Climate News, December 10, 2026.  
 <a href="https://www.njspotlightnews.org/2026/12/giant-data-centers-insatiable-thirst-for-water/">Link</a></li> 
 
 <li><strong>Q&A on Dam-Disclosure Law</strong>, Rutgers Today, September 15, 2026.  
