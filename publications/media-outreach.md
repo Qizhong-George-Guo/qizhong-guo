@@ -12,9 +12,9 @@ The following media interviews document public communication and outreach relate
 
 <ol reversed start="78">
 
-<li><strong>Interview on Green Infrastructure for Data Centers</strong>, South Jersey Climate News and NJ Spotlight News, December 10, 2026.  
-<a href="https://sjclimate.news/9015/news/the-dataone-data-center-and-the-kirkwood-cohansey-aquifer-what-is-the-effect/">Link 1</a></li> 
-<a href="https://www.njspotlightnews.org/2026/12/giant-data-centers-insatiable-thirst-for-water/">Link 2</a></li> 
+<li><strong>Interview on Green Infrastructure for Data Centers</strong>, South Jersey Climate News and NJ Spotlight News, December 10, 2026.<br>
+<a href="https://sjclimate.news/9015/news/the-dataone-data-center-and-the-kirkwood-cohansey-aquifer-what-is-the-effect/">Link 1</a> |
+<a href="https://www.njspotlightnews.org/2026/12/giant-data-centers-insatiable-thirst-for-water/">Link 2</a></li>
 
 <li><strong>Q&A on Dam-Disclosure Law</strong>, Rutgers Today, September 15, 2026.  
 <a href="https://www.rutgers.edu/news/new-jerseys-hidden-dams-come-light">Link</a></li> 
