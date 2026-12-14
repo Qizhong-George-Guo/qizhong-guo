@@ -10,12 +10,18 @@ The following media interviews document public communication and outreach relate
 
 ---
 
-<ol reversed start="76">
+<ol reversed start="78">
+
+<li><strong>Interview on Stormwater Management at Data Centers</strong>, South Jersey Climate News, December 10, 2026.  
+<a href="https://www.njspotlightnews.org/2026/12/giant-data-centers-insatiable-thirst-for-water/">Link</a></li> 
+
+<li><strong>Q&A on Dam-Disclosure Law</strong>, Rutgers Today, September 15, 2026.  
+<a href="https://www.rutgers.edu/news/new-jerseys-hidden-dams-come-light">Link</a></li> 
 
 <li><strong>Interview on Water Conservation</strong>, TIME Magazine, August 26, 2026.  
 <a href="https://time.com/article/2026/08/26/water-experts-s-habits-to-reduce-their-water-footprint/">Link</a></li> 
 
-<li><strong>Interview on Dam Disclosure Law</strong>, NJ.COM, August 14, 2026.  
+<li><strong>Interview on Dam-Disclosure Law</strong>, NJ.COM, August 14, 2026.  
 <a href="https://www.nj.com/news/2026/08/nj-new-dam-law-could-save-homebuyers-from-a-financial-nightmare-heres-what-it-does.html">Link</a></li>
 
 <li><strong>Interview on Aging Stormwater Infrastructure</strong>, PIX11 TV, July 29, 2026.  
