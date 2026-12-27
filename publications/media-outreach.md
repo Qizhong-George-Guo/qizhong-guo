@@ -17,7 +17,7 @@ The following media interviews document public communication and outreach relate
 
 <li><strong>Interview on Green Infrastructure for Data Centers</strong>, South Jersey Climate News and NJ Spotlight News, December 10, 2026. <a href="https://sjclimate.news/9015/news/the-dataone-data-center-and-the-kirkwood-cohansey-aquifer-what-is-the-effect/">Link 1</a>; <a href="https://www.njspotlightnews.org/2026/12/giant-data-centers-insatiable-thirst-for-water/">Link 2</a></li>
 
-<li><strong>Interview for the 30th Anniversary of the Cross-Strait Conference on Water Resources, Taiwan University, October 31, 2026. (video recording) </li>
+<li><strong>Interview for the 30th Anniversary of the Cross-Strait Conference on Water Resources, Taiwan University, October 31, 2026. (video recording)</li>
 
 <li><strong>Q&A on Dam-Disclosure Law</strong>, Rutgers Today, September 15, 2026.  
 <a href="https://www.rutgers.edu/news/new-jerseys-hidden-dams-come-light">Link</a></li> 
