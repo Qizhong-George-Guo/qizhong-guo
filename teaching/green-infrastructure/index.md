@@ -50,7 +50,7 @@ Green Infrastructure for Water Management is a graduate-level course centered on
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-3_Stormwater_Rules_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-3_Stormwater_Rules_(Infographic).pdf){:target="_blank"}
 
-### Topic I-4 Small-Scale Green Infrastructure
+### Topic I-4 Small-Scale Green Infrastructure (Updated December 2026)
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-4_Small_Scale_Green_Infrastructure_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-4_Small_Scale_Green_Infrastructure_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-4_Small_Scale_Green_Infrastructure_(Infographic).pdf){:target="_blank"}
