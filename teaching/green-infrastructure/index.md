@@ -60,7 +60,7 @@ Green Infrastructure for Water Management is a graduate-level course centered on
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-5_Large_Scale_GI_and_Non-GI_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-5_Large_Scale_GI_and_Non-GI_(Infographic).pdf){:target="_blank"}
 
-### Topic I-6 Hydraulics
+### Topic I-6 Hydraulics <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-6_Hydraulics_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-6_Hydraulics_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-6_Hydraulics_(Infographic).pdf){:target="_blank"}
