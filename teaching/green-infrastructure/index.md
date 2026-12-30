@@ -80,7 +80,7 @@ Green Infrastructure for Water Management is a graduate-level course centered on
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-9_Cost-Benefit_Estimates_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-9_Cost-Benefit_Estimates_(Infographic).pdf){:target="_blank"}
 
-### Topic I-10 Stormwater Management Planning <span style="font-size: 60%; font-weight: normal;">(Fall 2026)</span>
+### Topic I-10 Planning <span style="font-size: 60%; font-weight: normal;">(Fall 2026)</span>
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-10_Planning_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-10_Planning_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-10_Planning_(Infographic).pdf){:target="_blank"}
