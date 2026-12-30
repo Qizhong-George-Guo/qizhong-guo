@@ -28,34 +28,34 @@ Green Infrastructure for Water Management is a graduate-level course centered on
 
 ---
 ## Lecture Materials
-### Outline <span style="font-size: 60%; font-weight: normal;">(Updated December 2026)
+### Outline <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Course_Outline_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Course_Outline_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Course_Outline_(Infographic).pdf){:target="_blank"}
 
 ### Topic I: Stormwater Management 
 
-### Topic I-1 Hydrology <span style="font-size: 60%; font-weight: normal;">(Updated December 2026)</span>
+### Topic I-1 Hydrology <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-1_Hydrology_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-1_Hydrology_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-1_Hydrology_(Infographic).pdf){:target="_blank"}
 
-### Topic I-2 Water Quality <span style="font-size: 60%; font-weight: normal;">(Updated December 2026)</span>
+### Topic I-2 Water Quality <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-2_Water_Quality_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-2_Water_Quality_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-2_Water_Quality_(Infographic).pdf){:target="_blank"}
 
-### Topic I-3 Stormwater Rules <span style="font-size: 60%; font-weight: normal;">(Updated December 2026)</span>
+### Topic I-3 Stormwater Rules <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-3_Stormwater_Rules_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-3_Stormwater_Rules_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-3_Stormwater_Rules_(Infographic).pdf){:target="_blank"}
 
-### Topic I-4 Small-Scale Green Infrastructure <span style="font-size: 60%; font-weight: normal;">(Updated December 2026)</span>
+### Topic I-4 Small-Scale Green Infrastructure <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-4_Small_Scale_Green_Infrastructure_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-4_Small_Scale_Green_Infrastructure_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-4_Small_Scale_Green_Infrastructure_(Infographic).pdf){:target="_blank"}
 
-### Topic I-5 Large-Scale Green Infrastructure & Non-GI BMPs <span style="font-size: 60%; font-weight: normal;">(Updated December 2026)</span>
+### Topic I-5 Large-Scale Green Infrastructure & Non-GI BMPs <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-5_Large_Scale_GI_and_Non-GI_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-5_Large_Scale_GI_and_Non-GI_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-5_Large_Scale_GI_and_Non-GI_(Infographic).pdf){:target="_blank"}
