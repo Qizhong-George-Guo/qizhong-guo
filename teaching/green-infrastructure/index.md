@@ -108,7 +108,7 @@ Green Infrastructure for Water Management is a graduate-level course centered on
 
 (*The course materials on this page are being updated as I teach this course again in Fall 2026. The briefing document, slide deck, and infographic linked above were initially generated using NotebookLM based on my original Fall 2024 lecture slides.*
 
-These AI-generated materials are intended to support review, synthesis, and reflection, but they do not replace the original lecture slides. The original slides remain the authoritative and most complete course materials and should be used to guide homework assignments and other coursework. Please contact me if you need access to the original slides or additional course resources.)
+*These AI-generated materials are intended to support review, synthesis, and reflection, but they do not replace the original lecture slides. The original slides remain the authoritative and most complete course materials and should be used to guide homework assignments and other coursework. Please contact me if you need access to the original slides or additional course resources.*)
 
 ---
 
