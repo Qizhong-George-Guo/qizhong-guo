@@ -85,10 +85,10 @@ Green Infrastructure for Water Management is a graduate-level course centered on
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-10_Planning_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-10_Planning_(Infographic).pdf){:target="_blank"}
 
-### Topic I-11 Design Procedures & Examples 
-- [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-10_Design_Procedures_(Briefing_Document).pdf){:target="_blank"}
-- [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-10_Design_Procedures_(Slide_Deck).pdf){:target="_blank"}
-- [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-10_Design_Procedures_(Infographic).pdf){:target="_blank"}
+### Topic I-11 Design Procedures & Examples <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
+- [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-11_Design_Procedures_(Briefing_Document).pdf){:target="_blank"}
+- [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-11_Design_Procedures_(Slide_Deck).pdf){:target="_blank"}
+- [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-11_Design_Procedures_(Infographic).pdf){:target="_blank"}
 
 ### Topic II: Wastewater and Watershed Management 
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_II_Wastewater_(Briefing_Document).pdf){:target="_blank"}
