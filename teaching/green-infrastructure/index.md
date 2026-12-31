@@ -28,64 +28,64 @@ Green Infrastructure for Water Management is a graduate-level course centered on
 
 ---
 ## Lecture Materials
-### Outline <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)
+### Outline 
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Course_Outline_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Course_Outline_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Course_Outline_(Infographic).pdf){:target="_blank"}
 
 ### Topic I: Stormwater Management 
 
-### Topic I-1 Hydrology <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
+### Topic I-1 Hydrology 
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-1_Hydrology_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-1_Hydrology_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-1_Hydrology_(Infographic).pdf){:target="_blank"}
 
-### Topic I-2 Water Quality <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
+### Topic I-2 Water Quality 
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-2_Water_Quality_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-2_Water_Quality_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-2_Water_Quality_(Infographic).pdf){:target="_blank"}
 
-### Topic I-3 Stormwater Rules <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
+### Topic I-3 Stormwater Rules 
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-3_Stormwater_Rules_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-3_Stormwater_Rules_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-3_Stormwater_Rules_(Infographic).pdf){:target="_blank"}
 
-### Topic I-4 Small-Scale Green Infrastructure <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
+### Topic I-4 Small-Scale Green Infrastructure 
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-4_Small_Scale_Green_Infrastructure_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-4_Small_Scale_Green_Infrastructure_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-4_Small_Scale_Green_Infrastructure_(Infographic).pdf){:target="_blank"}
 
-### Topic I-5 Large-Scale Green Infrastructure & Non-GI BMPs <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
+### Topic I-5 Large-Scale Green Infrastructure & Non-GI BMPs 
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-5_Large_Scale_GI_and_Non-GI_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-5_Large_Scale_GI_and_Non-GI_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-5_Large_Scale_GI_and_Non-GI_(Infographic).pdf){:target="_blank"}
 
-### Topic I-6 Hydraulics <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
+### Topic I-6 Hydraulics 
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-6_Hydraulics_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-6_Hydraulics_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-6_Hydraulics_(Infographic).pdf){:target="_blank"}
 
-### Topic I-7 Groundwater Recharge <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
+### Topic I-7 Groundwater Recharge 
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-7_Groundwater_Recharge_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-7_Groundwater_Recharge_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-7_Groundwater_Recharge_(Infographic).pdf){:target="_blank"}
 
-### Topic I-8 Soil Erosion Control <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
+### Topic I-8 Soil Erosion Control 
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-8_Soil_Erosion_Control_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-8_Soil_Erosion_Control_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-8_Soil_Erosion_Control_(Infographic).pdf){:target="_blank"}
 
-### Topic I-9 Cost-Benefit Estimates <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
+### Topic I-9 Cost-Benefit Estimates 
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-9_Cost-Benefit_Estimates_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-9_Cost-Benefit_Estimates_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-9_Cost-Benefit_Estimates_(Infographic).pdf){:target="_blank"}
 
-### Topic I-10 Planning <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
+### Topic I-10 Planning 
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-10_Planning_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-10_Planning_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-10_Planning_(Infographic).pdf){:target="_blank"}
 
-### Topic I-11 Design Procedures & Examples <span style="font-size: 60%; font-weight: normal;">(Updated Fall 2026)</span>
+### Topic I-11 Design Procedures & Examples 
 - [Briefing Document (PDF)](/files/teaching/green-infrastructure/Topic_I-11_Design_Procedures_(Briefing_Document).pdf){:target="_blank"}
 - [Slide Deck (PDF)](/files/teaching/green-infrastructure/Topic_I-11_Design_Procedures_(Slide_Deck).pdf){:target="_blank"}
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_I-11_Design_Procedures_(Infographic).pdf){:target="_blank"}
@@ -111,9 +111,7 @@ Green Infrastructure for Water Management is a graduate-level course centered on
 - [Infographic (PDF)](/files/teaching/green-infrastructure/Topic_V-Sustainability_(Infographic).pdf){:target="_blank"}
 
 
-(*The course materials on this page are being updated as I teach this course again in Fall 2026. The briefing document, slide deck, and infographic linked above were initially generated using NotebookLM based on my original Fall 2024 lecture slides.*
-
-*These AI-generated materials are intended to support review, synthesis, and reflection, but they do not replace the original lecture slides. The original slides remain the authoritative and most complete course materials and should be used to guide homework assignments and other coursework. Please contact me if you need access to the original slides or additional course resources.*)
+(*The briefing document, slide deck, and infographic linked above were initially generated using Gemini Notebook based on my Fall 2026 lecture slides. These AI-generated materials are intended to support review, synthesis, and reflection, but they do not replace the original lecture slides. The original slides remain the authoritative and most complete course materials and should be used to guide homework assignments and other coursework. Please contact me if you need access to the original slides or additional course resources.*)
 
 ---
 
